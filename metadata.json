@@ -1,0 +1,6 @@
+{
+  "name": "Self repairing circuits",
+  "description": "An AI-powered tool to analyze electronic circuit sensor data, diagnose faults, and suggest recovery actions using the Gemini API.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
